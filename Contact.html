@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — YOUR NAME</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script defer src="assets/js/script.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">YourName<span class="muted">.dev</span></a>
+        <button id="menuBtn" class="menu-btn" aria-expanded="false">Menu</button>
+        <nav id="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="section contact-grid">
+            <div>
+                <h1>Contact Me</h1>
+                <p class="lead">Send a message — I usually respond within 24–48 hours.</p>
+
+                <form id="contactForm">
+                    <label>Name</label>
+                    <input type="text" id="cname" required placeholder="Your name">
+                    <label>Email</label>
+                    <input type="email" id="cemail" required placeholder="you@example.com">
+                    <label>Message</label>
+                    <textarea id="cmessage" required placeholder="Write your message..."></textarea>
+                    <div style="display:flex;gap:10px;margin-top:8px">
+                        <!-- Default uses mailto so no backend required; script also validates -->
+                        <button class="btn" type="submit">Send</button>
+                        <button class="btn ghost" type="reset">Reset</button>
+                    </div>
+                    <p id="formStatus" class="small muted" style="margin-top:8px"></p>
+                </form>
+            </div>
+
+            <aside class="card">
+                <div class="card-inner" style="padding:16px">
+                    <h3>Get in touch</h3>
+                    <p class="small muted">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+                    <p class="small muted">Location: Your City, Country</p>
+                    <p class="small muted">Phone: +92-XXXXXXXXXX (optional)</p>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div>© <span id="year4"></span> YOUR NAME</div>
+            <div class="social muted">GitHub • LinkedIn • Email</div>
+        </div>
+    </footer>
+</body>
+
+</html>
